@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EzyInviter - Undangan Digital Cepat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>EzyInviter</h1>
+        <p>Undangan Digital Cepat dan Mudah</p>
+    </header>
+
+    <nav>
+        <a href="#home">Beranda</a>
+        <a href="#features">Fitur</a>
+        <a href="#gallery">Galeri</a>
+        <a href="#login">Login</a>
+        <a href="#about">Tentang</a>
+        <a href="#contact">Kontak</a>
+    </nav>
+
+    <section id="home" class="hero">
+        <h2>Buat Undangan Digital dalam Hitungan Menit!</h2>
+        <p>Dengan EzyInviter, kirim undangan ke acara Anda tanpa ribet. Pilih template, isi detail, dan bagikan linknya.</p>
+        <button onclick="document.getElementById('login').scrollIntoView();">Mulai Sekarang</button>
+    </section>
+
+    <div class="container" id="features">
+        <h2>Fitur Utama</h2>
+        <div class="features">
+            <div class="feature">
+                <h3>Template Siap Pakai</h3>
+                <p>Pilih dari ratusan template untuk ulang tahun, pernikahan, atau acara lainnya.</p>
+            </div>
+            <div class="feature">
+                <h3>Mudah Digunakan</h3>
+                <p>Interface sederhana, tidak perlu keahlian teknis. Buat undangan dalam 5 menit.</p>
+            </div>
+            <div class="feature">
+                <h3>Gratis & Ramah Lingkungan</h3>
+                <p>Tidak perlu cetak kertas. Bagikan via email, WhatsApp, atau media sosial.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="container" id="gallery">
+        <h2>Galeri Template</h2>
+        <div class="gallery">
+            <img src="/gambar/undangan 1.jpeg" alt="Template Ulang Tahun">
+            <img src="/gambar/images.jpeg" alt="Template Pernikahan">
+            <img src="/gambar/images (1).jpeg" alt="Template Seminar">
+        </div>
+    </div>
+
+    <div class="container" id="login">
+        <h2>Menu Login</h2>
+        <div class="login-form">
+            <form id="loginForm" action="#" method="post">
+                <label for="username">Username atau Email:</label>
+                <input type="text" id="username" name="username" required>
+
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" required>
+
+                <button type="submit">Login</button>
+            </form>
+            <p><a href="#" onclick="toggleRegister()">Belum punya akun? Daftar</a> | <a href="#">Lupa Password?</a></p>
+        </div>
+
+        <div class="login-form" id="registerForm" style="display: none;">
+            <h3>Daftar Akun Baru</h3>
+            <form action="#" method="post">
+                <label for="regEmail">Email:</label>
+                <input type="email" id="regEmail" name="email" required>
+
+                <label for="regUsername">Username:</label>
+                <input type="text" id="regUsername" name="username" required>
+
+                <label for="regPassword">Password:</label>
+                <input type="password" id="regPassword" name="password" required>
+
+                <button type="submit">Daftar</button>
+            </form>
+            <p><a href="#" onclick="toggleRegister()">Sudah punya akun? Login</a></p>
+        </div>
+    </div>
+
+    <div class="container" id="about">
+        <h2>Tentang Kami</h2>
+        <p>EzyInviter adalah platform inovatif untuk undangan digital yang dibuat untuk memudahkan hidup Anda. Kami berkomitmen untuk memberikan pengalaman yang cepat, aman, dan menyenangkan.</p>
+    </div>
+
+    <div class="container" id="contact">
+        <h2>Kontak Kami</h2>
+        <p>Email: nrhenieni@gmail.com | Telepon: 0823-9685-8256</p>
+    </div>
+
+    <footer>
+        <p>&copy; 2023 EzyInviter. Semua hak dilindungi.</p>
+    </footer>
+
+    <script>
+        function toggleRegister() {
+            const loginForm = document.getElementById('loginForm').parentElement;
+            const registerForm = document.getElementById('registerForm');
+            if (registerForm.style.display === 'none') {
+                loginForm.style.display = 'none';
+                registerForm.style.display = 'block';
+            } else {
+                registerForm.style.display = 'none';
+                loginForm.style.display = 'block';
+            }
+        }
+
+        // Validasi sederhana untuk form login
+        document.getElementById('loginForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Login berhasil! (Ini simulasi saja)');
+        });
+    </script>
+
+</body>
+</html>
